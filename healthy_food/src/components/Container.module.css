@@ -1,0 +1,9 @@
+.container {
+    width: 50%;
+    background-color: #eeeccc;
+    border: 1px solid #000;
+    border-radius: 5px;
+    min-width: 350px;
+    padding: 10px;
+    margin: 15px;
+}
